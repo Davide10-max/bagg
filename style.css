@@ -1,0 +1,11 @@
+body { font-family: sans-serif; text-align: center; margin: 0; padding: 0; }
+.battery { padding: 10px; font-size: 1.2em; background: #eee; position: fixed; top: 0; width: 100%; }
+.weight-circle { width: 150px; height: 150px; border-radius: 50%; border: 8px solid green; display: flex; align-items: center; justify-content: center; margin: 80px auto 20px; font-size: 1.5em; }
+.dot { height: 12px; width: 12px; border-radius: 50%; display: inline-block; margin-left: 5px; }
+.green { background: green; }
+.red { background: red; }
+.locks { position: fixed; bottom: 10px; width: 100%; display: flex; justify-content: center; gap: 20px; font-size: 2em; }
+.arrow { display: inline-block; margin: 10px; text-decoration: none; }
+.slide-down { animation: slideDown 0.5s ease; }
+@keyframes slideDown { from { transform: translateY(-100%);} to { transform: translateY(0);} }
+.advice { color: red; padding: 15px; font-weight: bold; }
